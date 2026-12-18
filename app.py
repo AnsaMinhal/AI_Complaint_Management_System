@@ -3,7 +3,7 @@ import joblib
 import sqlite3
 import os
 app = Flask(__name__)
-app.config["SECRET_KEY"] = os.environ["SECRET_KEY"]')
+app.config["SECRET_KEY"] = os.environ["SECRET_KEY"]
 
 # Load AI models
 category_model = joblib.load('complaint_model.pkl')
